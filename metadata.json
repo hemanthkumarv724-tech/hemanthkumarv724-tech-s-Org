@@ -1,0 +1,6 @@
+{
+  "name": "Music Stream",
+  "description": "A modern, high-end, responsive music streaming web player styled with interactive futuristic neon graphics and synced lyrics telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
