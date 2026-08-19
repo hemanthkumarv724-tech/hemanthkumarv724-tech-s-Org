@@ -6,6 +6,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { X, UploadCloud, Music } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { AudioProvider, useAudio } from './components/AudioContext';
 import { BackgroundParticles } from './components/BackgroundParticles';
 import { LoadingScreen } from './components/LoadingScreen';
@@ -266,6 +267,7 @@ export default function App() {
   return (
     <AudioProvider>
       <AppContent />
+      <SpeedInsights />
     </AudioProvider>
   );
 }
